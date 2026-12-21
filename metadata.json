@@ -1,0 +1,6 @@
+{
+  "name": "Khaata AI",
+  "description": "Your handwritten expenses. Finally, in order. Photograph a handwritten expense sheet, review AI readings with clear uncertainty flags, edit entries with instant totals, and export verified summaries.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
